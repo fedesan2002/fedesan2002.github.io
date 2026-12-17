@@ -1,0 +1,111 @@
+@media(max-width:1120px){
+ .topbar{padding-inline:1rem;gap:1.5rem}.frame{width:89%}
+ .intro{min-height:0}.stack{width:98%;margin-right:-2%}
+ .bio{font-size:1.05rem}
+ nav{gap:1.35rem}nav a{font-size:.88rem}
+ .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .project-title{font-size:1.6rem}
+ .split{grid-template-columns:35% 61%;gap:4%}
+}
+@media(max-width:940px){
+ #hamburger{display:grid;width:2.45rem;height:2.45rem}
+ .topbar{top:.75rem;margin-top:.75rem;min-height:4rem}
+ nav{display:none}.topbar.expanded nav{display:flex;flex-direction:column;align-items:stretch;position:absolute;inset:calc(100% + .5rem) 0 auto;gap:0;border:1px solid #39445a;padding:.5rem 1.2rem;background:#0b111ffb;border-radius:1.1rem;box-shadow:0 1.5rem 3rem #0308128f}
+ nav a{padding:1rem;font-size:1rem}nav a+a{border-top:1px solid var(--line)}
+ .actions{gap:.8rem}
+ h1{font-size:clamp(4rem,9vw,5.35rem)}
+ .intro{padding-block:4.25rem 4.5rem;grid-template-columns:52% 48%}
+ .hello .bio{font-size:1rem}
+ .stack{width:105%;margin-right:-5%}
+ .hero-actions{gap:.65rem}.hero-actions .btn{font-size:.95rem;padding-inline:1.05rem;min-height:3rem}
+ .filters{gap:.4rem}.filters button{padding:.65rem .78rem}
+ h2{font-size:2.55rem}
+ .block{padding-block:3.7rem}
+ .block-header{margin-bottom:1.7rem}
+ .split,.contact{grid-template-columns:1fr;gap:2.5rem}
+ .channel{justify-self:start}
+ .contact{gap:1.3rem}.contact p{max-width:unset}
+ .project-copy{padding:1.25rem}
+ .project-title{font-size:1.4rem}
+ .email{font-size:1.48rem}
+}
+@media(max-width:730px){
+ .topbar{gap:.5rem;width:94%;padding:.59rem .76rem;border-radius:.97rem;top:.6rem;margin-top:.6rem;min-height:3.7rem}
+ .frame{width:89%}.brand{font-size:.95rem;gap:.6rem}.mark{height:2.2rem;font-size:.97rem}
+ .actions{gap:.6rem}.languages{border-radius:.55rem}
+ .languages button{font-size:.78rem;height:1.8rem;min-width:1.95rem}
+ .cv{font-size:.87rem;padding:.58rem .78rem;min-height:2.3rem;gap:.4rem}
+ .intro{display:flex;flex-direction:column;align-items:stretch;padding:3.5rem 0 3.8rem;gap:1.8rem}
+ .hello{max-width:31rem}
+ .location{font-size:.76rem}
+ h1{font-size:clamp(4.5rem,15vw,6.15rem);margin:1.25rem 0 1.28rem -.052em;letter-spacing:-.059em}
+ .role{font-size:clamp(1.62rem,6vw,1.95rem)}
+ .bio{margin-top:.88rem;line-height:1.63}
+ .hero-actions{margin-top:1.55rem;gap:.8rem}
+ .hero-actions .btn{font-size:.97rem;min-height:2.95rem;padding-inline:1.15rem}
+ .stack{width:min(95%,25rem);margin:-.55rem auto .9rem;transform:none}
+ .stack figcaption{font-size:.815rem;top:calc(100% + .15rem)}
+ .atmosphere{height:70rem;background:radial-gradient(ellipse 80% 38% at 56% 62%,#1c448979,transparent),linear-gradient(#0e1728,transparent)}
+ .atmosphere:after{mask-image:linear-gradient(black 55%,transparent 95%)}
+ .block{padding-block:3.25rem}.projects{padding-top:2.75rem}
+ .block-header{flex-direction:column;align-items:flex-start;gap:1.4rem}
+ .filters{gap:.5rem}
+ .cards{grid-template-columns:1fr;gap:1.35rem}
+ .project-copy{padding:1.3rem}.project-title{font-size:1.5rem}
+ .split{gap:2rem}.study article{gap:.94rem}.badge{width:2.5rem;height:2.5rem;font-size:1.1rem;border-radius:.7rem}
+ .split p:not(.subtitle),.split li,.contact p{font-size:1rem}
+ .study article+article{margin-top:1.8rem;padding-top:1.8rem}
+ p.subtitle{font-size:1rem}.work-name h3{font-size:1.85rem}
+ .channel{gap:.86rem}.email{font-size:clamp(1rem,5.2vw,1.45rem)}
+ #lightbox{width:96vw}
+ .large img{width:max-content;max-width:none;max-height:95svh}
+ .large img[src*="booming-portada"],.large img[src$="baristas.webp"]{width:190vw;height:auto;max-height:none}
+ footer{flex-wrap:wrap;gap:1rem 1.6rem;font-size:.88rem}
+ footer .brand{flex-basis:100%}
+ #detail-body{padding:2.15rem 1.35rem 1.55rem}
+ #detail-body .mono{font-size:.75rem;margin-bottom:.6rem;line-height:1.6}
+ #detail-body h2{margin-top:1.4rem}
+ #detail-body h3{font-size:1.35rem}
+ .skill-detail #detail-body h2{font-size:2rem}.skill-cap{width:4.8rem}
+ .source-links{gap:.65rem}.source-links .btn{font-size:.915rem;flex:1}
+ .shot{min-height:0}.shot img{max-height:21rem}
+ .switcher{gap:.4rem}.switcher button{font-size:.86rem;padding:.5rem .62rem}
+ .demo:not(.route){padding:1rem}
+ .demo .graph{aspect-ratio:auto;height:13.5rem;padding:1rem 1rem 1.8rem}
+ .shop-total{font-size:.8rem;gap:.45rem}.shop-total strong{font-size:.91rem}
+ .volumes{gap:3%}.volumes button{width:17.6%}
+ .route-footer{gap:.94rem}
+}
+@media(max-width:525px){
+ .topbar .brand>span+span,.long{display:none}
+ .filters .short{display:inline!important}
+ .topbar .brand{flex:1}
+ .topbar .mark{height:2.25rem}
+ .topbar{padding:.6rem .7rem}.actions{gap:.6rem}
+ .filters{gap:.4rem;flex-wrap:nowrap;width:100%}.filters button{font-size:.865rem;padding:.7rem .56rem;flex-grow:1}
+ .badge{display:none}
+ .channel{gap:.5rem}.email{gap:.54rem}
+ .channel .icon-btn{width:2.3rem;height:2.3rem}
+ .stack{width:92%}
+}
+@media(max-width:395px){
+ .filters button{padding:.65rem .46rem;font-size:.823rem}
+ .hero-actions .btn{padding-inline:.96rem}
+ .frame{width:90%}.intro{padding-top:3rem}
+ .project-copy{padding:1.17rem}
+ #detail-body{padding-inline:1.12rem}
+ .filters{gap:.3rem}
+}
+@media(max-width:355px){
+ .cv .icon{display:none}
+ .hero-actions .btn{padding-inline:.78rem;font-size:.9rem}
+ .role{font-size:1.55rem}h1{font-size:3.94rem}
+ .location{font-size:.75rem;letter-spacing:.075em}
+ .filters{display:grid;grid-template-columns:1fr 1fr}
+ .channel .email{font-size:1rem}
+ .tags span{font-size:.75rem}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}*,*:after,*:before{animation-duration:0s!important;transition:none!important}
+ .key:hover img,.project:hover,.project:hover .screen,.project:hover .mobile{transform:none}
+}

@@ -1,0 +1,1 @@
+The keyboard uses shapes from Material Design Icons by Pictogrammers (Apache 2.0). The colors and styling are customized. Font licenses appear in this folder. Project images are taken from the projects shown. The product covers belong to their respective authors and publishers.
